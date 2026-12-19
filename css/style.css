@@ -1,0 +1,27 @@
+.navbar{
+    position: fixed;
+    z-index: 1015;
+    top: 0%;
+    left: 0%;
+    width: 100%;
+}
+
+.me{
+    width: 40px;
+}
+
+.whatsapp{
+    font-size:25px;
+}
+
+/* Default height for small devices */
+#intro-example {
+    height: 400px;
+}
+
+/* Height for devices larger than 992px */
+@media (min-width: 992px) {
+    #intro-example {
+        height: 600px;
+    }
+}
